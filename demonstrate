@@ -1,0 +1,37 @@
+# Create two sets
+a = {1, 2, 3, 4}
+b = {3, 4, 5, 6}
+
+print("Set A:", a)
+print("Set B:", b)
+
+# Add element
+a.add(7)
+print("\nAfter adding 7 to Set A:", a)
+
+# Remove element
+a.remove(2)
+print("After removing 2 from Set A:", a)
+
+# Union
+print("\nUnion:", a.union(b))
+
+# Intersection
+print("Intersection:", a.intersection(b))
+
+# Difference
+print("Difference (A - B):", a.difference(b))
+
+# Symmetric Difference
+print("Symmetric Difference:", a.symmetric_difference(b))
+
+# Check element
+if 3 in a:
+    print("\n3 is present in Set A")
+else:
+    print("\n3 is not present in Set A")
+
+# Remove duplicates from list
+numbers = [1, 2, 2, 3, 4, 4, 5]
+unique_numbers = set(numbers)
+print("\nList without duplicates:", unique_numbers)
